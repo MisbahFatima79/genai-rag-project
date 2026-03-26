@@ -3,7 +3,7 @@
 ## 🚀 Features
 - RAG (Retrieval-Augmented Generation)
 - FAISS Vector Database
-- Multi-Agent Workflow
+- Multi-Agent Workflow (Planner, Executor, Validator)
 - FastAPI Backend
 - Streamlit UI
 
@@ -12,14 +12,7 @@ Python, LangChain, FAISS, HuggingFace, FastAPI, Streamlit
 
 ## ▶️ Run Project
 
-pip install -r requirements.txt  
-uvicorn app.api:app --reload  
+```bash
+pip install -r requirements.txt
+uvicorn app.api:app --reload
 streamlit run ui/app.py
-
-## 📌 Description
-AI system that answers questions from documents using LLM + vector search.
-
-
-git init
-git add .
-git commit -m "Initial commit - GenAI project"
