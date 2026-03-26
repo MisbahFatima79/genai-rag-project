@@ -18,3 +18,8 @@ streamlit run ui/app.py
 
 ## 📌 Description
 AI system that answers questions from documents using LLM + vector search.
+
+
+git init
+git add .
+git commit -m "Initial commit - GenAI project"
